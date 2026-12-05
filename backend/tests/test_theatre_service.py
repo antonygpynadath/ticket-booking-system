@@ -1,0 +1,2 @@
+"""Theatre service tests."""
+
